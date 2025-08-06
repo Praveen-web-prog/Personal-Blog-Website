@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.Admin_Api_Controller",
+    "Method": "DeleteArticle",
+    "RelativePath": "api/Admin_Api_/{Id}/Delete-Article",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.Admin_Api_Controller",
+    "Method": "UpdateNewArticle",
+    "RelativePath": "api/Admin_Api_/{Id}/Update-Article",
+    "HttpMethod": "PATCH",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "patchDoc",
+        "Type": "Microsoft.AspNetCore.JsonPatch.JsonPatchDocument\u00601[[Personal_Blog_Api1.Models.Entity.AddNewArticleEntity, Personal-Blog-Api1, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "IsRequired": true
+      },
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.Admin_Api_Controller",
+    "Method": "ShowArticleTitle",
+    "RelativePath": "api/Admin_Api_/Admin-View",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.Admin_Api_Controller",
+    "Method": "AddNewArticle",
+    "RelativePath": "api/Admin_Api_/New-Article",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "article",
+        "Type": "Personal_Blog_Api1.Models.AddNewArticleDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.AuthorizationController",
+    "Method": "Login",
+    "RelativePath": "api/Authorization/Login/{Id}",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "UserCred",
+        "Type": "Personal_Blog_Api1.Models.UserCredentialsDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Personal_Blog_Api1.Controllers.AuthorizationController",
+    "Method": "Register",
+    "RelativePath": "api/Authorization/Register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserCred",
+        "Type": "Personal_Blog_Api1.Models.UserCredentialsDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
